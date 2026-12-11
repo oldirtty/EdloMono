@@ -4,7 +4,7 @@ Edlo Mono is a fork of [Edlo](https://github.com/ehamiter/Edlo) by Eric Hamiter.
 
 * Five weights: Light, Regular, Medium, SemiBold and Bold, each with an Italic (10 TrueType variants).
 * Added glyphs that the original lacks: `Ã ã Õ õ Ñ ñ Ç ç`.
-* Pre-patched [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) builds (Nerd Font and Nerd Font Mono).
+* Pre-patched [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) build (`EdloMono Nerd`).
 
 Edlo Mono is an independent derivative and is not made or endorsed by Eric Hamiter or Stephen G. Hartke.
 
@@ -20,15 +20,35 @@ Edlo is the marriage of these edits and Mr. Hartke's original vision. The zero n
 
 ### Installation
 
-On Linux, copy the variants you want to your user fonts directory and refresh the font cache:
+On Linux, install the fonts in your user fonts directory and refresh the font cache. Choose one of the two methods.
+
+**From a release**
+
+Download `EdloMono.zip` from the [latest release](https://github.com/oldirtty/EdloMono/releases/latest). It contains the base fonts and the Nerd Font build in a single `EdloMono` folder.
 
 ```sh
-mkdir -p ~/.local/share/fonts/EdloMono
-cp fonts/ttf/EdloMono-*.ttf ~/.local/share/fonts/EdloMono/
+unzip EdloMono.zip -d ~/.local/share/fonts/
 fc-cache -f
 ```
 
-The Nerd Font builds are in `fonts/nerd`. The font family is `EdloMono` (base) and `EdloMono Nerd Font` / `EdloMono Nerd Font Mono` (patched).
+To install only one of the two sets:
+
+```sh
+unzip EdloMono.zip 'EdloMono/EdloMono-*' -d ~/.local/share/fonts/       # base fonts
+unzip EdloMono.zip 'EdloMono/EdloMonoNerd-*' -d ~/.local/share/fonts/   # Nerd Font build
+fc-cache -f
+```
+
+**From the repository**
+
+```sh
+mkdir -p ~/.local/share/fonts/
+cp -r fonts/EdloMono ~/.local/share/fonts/
+cp -r fonts/EdloMonoNerd ~/.local/share/fonts/   # optional: Nerd Font build
+fc-cache -f
+```
+
+The Nerd Font build is in `fonts/EdloMonoNerd`. The font families are `EdloMono` (base) and `EdloMono Nerd` (patched). Check the installation with `fc-list | grep -i edlomono`, then select the family in your terminal or editor.
 
 The variants are generated from `sources/edlo.ttf` with `scripts/make_variants.py` and `scripts/patch_nerd.sh`.
 

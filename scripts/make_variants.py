@@ -21,7 +21,7 @@ import psMat
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "sources" / "edlo.ttf"
-OUT_DIR = ROOT / "fonts" / "ttf"
+OUT_DIR = ROOT / "fonts" / "EdloMono"
 
 FAMILY = "EdloMono"
 ITALIC_ANGLE_DEG = 11.0
