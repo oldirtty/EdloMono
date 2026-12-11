@@ -28,7 +28,7 @@ cp fonts/ttf/EdloMono-*.ttf ~/.local/share/fonts/EdloMono/
 fc-cache -f
 ```
 
-The Nerd Font builds are in `fonts/nerd`. The font family is `Edlo Mono` (base) and `EdloMono Nerd Font` / `EdloMono Nerd Font Mono` (patched).
+The Nerd Font builds are in `fonts/nerd`. The font family is `EdloMono` (base) and `EdloMono Nerd Font` / `EdloMono Nerd Font Mono` (patched).
 
 The variants are generated from `sources/edlo.ttf` with `scripts/make_variants.py` and `scripts/patch_nerd.sh`.
 
