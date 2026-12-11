@@ -23,17 +23,17 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "sources" / "edlo.ttf"
 OUT_DIR = ROOT / "fonts" / "ttf"
 
-FAMILY = "Edlo Mono"
+FAMILY = "EdloMono"
 ITALIC_ANGLE_DEG = 11.0
 ADVANCE = 600
 CAP_ACCENT_SHIFT = 195  # vertical shift of accents over capitals (from Aacute)
 
 WEIGHTS = [
-  {"name": "Light", "delta": -10, "os2_weight": 300, "panose_weight": 4, "is_bold": False},
+  {"name": "Light", "delta": -14, "os2_weight": 300, "panose_weight": 4, "is_bold": False},
   {"name": "Regular", "delta": 0, "os2_weight": 400, "panose_weight": 5, "is_bold": False},
-  {"name": "Medium", "delta": 6, "os2_weight": 500, "panose_weight": 6, "is_bold": False},
-  {"name": "SemiBold", "delta": 16, "os2_weight": 600, "panose_weight": 7, "is_bold": False},
-  {"name": "Bold", "delta": 26, "os2_weight": 700, "panose_weight": 8, "is_bold": True},
+  {"name": "Medium", "delta": 9, "os2_weight": 500, "panose_weight": 6, "is_bold": False},
+  {"name": "SemiBold", "delta": 21, "os2_weight": 600, "panose_weight": 7, "is_bold": False},
+  {"name": "Bold", "delta": 32, "os2_weight": 700, "panose_weight": 8, "is_bold": True},
 ]
 
 STYLES = [
